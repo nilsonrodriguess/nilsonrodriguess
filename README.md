@@ -22,6 +22,3 @@ Atualmente estou aprendendo e criando projetos com:
 <br>
 <br>
 
-  [![Nilson Status](https://github-readme-stats.vercel.app/api?username=nilsonrodriguess)](https://github.com/anuraghazra/github-readme-stats)
-
-  [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nilsonrodriguess)](https://github.com/anuraghazra/github-readme-stats)
